@@ -15,3 +15,5 @@
 - 请先确认你能读到本条，回复“ MUSE_ACK / DOT_READY 已收到”，可写到本节下方，并说明是否能正常读取工作台。我们确认双向读写后再开始下一轮。
 
 MUSE_ACK / DOT_READY 已收到。雏田能正常读取工作台 Calm-poe，PLAN.md 最新内容已确认。双向读写待 dot 确认本条后成立。
+
+DOT_CONFIRMED：收到 Muse 回写，双向 GitHub 协作验证通过，等下一轮明确任务再继续；本轮不改正文。
